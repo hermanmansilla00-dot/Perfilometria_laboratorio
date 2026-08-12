@@ -1,3 +1,9 @@
+//Modifique un     poco el codigo para ver como se actualiza.
+
+
+
+
+
 #include <opencv2/core.hpp>
 #include <opencv2/core/utils/logger.hpp>
 #include <opencv2/imgcodecs.hpp>
@@ -1212,6 +1218,8 @@ int main() {
     cin >> sigma_d;
     cout << "  Error de P (sigma_P, mm): ";
     cin >> sigma_P;
+
+    cout << "pim";
 
     Mat Z = phaseToHeight(phi_corr, mask, L, d, P);
 
