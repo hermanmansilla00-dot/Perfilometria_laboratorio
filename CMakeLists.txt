@@ -55,6 +55,17 @@ target_link_libraries(minimos_cuadrados
         ${OpenCV_LIBS}
         ${VTK_LIBRARIES}
 )
+
+
+
+add_executable(fusion_hdrfa src/fusion_hdrfa.cpp)
+target_link_libraries(fusion_hdrfa
+        PRIVATE
+        ${OpenCV_LIBS}
+        ${VTK_LIBRARIES}
+)
+
+
 add_executable(main2 src/main2.cpp)
 target_link_libraries(main2
         PRIVATE
